@@ -18,6 +18,7 @@ According to our versioning policy, updates to the 1.5.x branch will not change 
 
 ### Planned features
 * Better support for hybrid architectures (AMD APUs, etc.). More hardware of that kind will hit the market...
+* Complex arithmetics
 * More algorithms for eigenvalue computations
 * Stabilize existing (experimental or OpenCL-only) functionality (AMG, SPAI, FFT, etc.)
 * Fast dense solver (LU factorization) with pivoting
