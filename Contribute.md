@@ -9,7 +9,12 @@ As a free open-source project, we rely on input from the community to further im
 
 ### Some Coding without having to know ViennaCL internals
 * **Installer**: Windows-Users typically expect to have a 'double-clickable Installer' file. We don't have this yet, so any input is welcome :-)
-* **Benchmarks (with or without GUI)**: We accumulated a set of nice command-line-driven benchmarks over time in `examples/benchmarks`. Any additional benchmarks are welcome, particularly if they can be compiled into standalone GUI applications.
+* **Benchmarks (with or without GUI)**: We accumulated a set of nice command-line-driven benchmarks over time in `examples/benchmarks`. Any additional benchmarks are welcome - Standalone GUI applications are particularly of interest.
+* **Wrappers for other languages**: We are currently making the ViennaCL functionality via a C interface, from which it can be called using other languages (current work in progress: PyViennaCL for a Python wrapper).
 
 ### Extending the ViennaCL core
-TODO
+* **Additional sparse matrix formats**: Any additions to the current set of CSR, COO, ELL, and HYB formats is appreciated.
+* **Banded Matrices**: Any solvers for banded matrices (including tridiagonal matrices) are of interest to us.
+* **Preconditioners**: Extensions and improvements to existing preconditioners as well as new types of preconditioners are of welcome.
+
+If you have a cool feature in mind which is not listed above, don't hesitate and get in contact with us at [viennacl-devel@lists.sourceforge.net](mailto:viennacl-devel@lists.sourceforge.net)
