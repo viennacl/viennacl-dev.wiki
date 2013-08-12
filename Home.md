@@ -1,1 +1,6 @@
-Welcome to the viennacl-dev wiki!
+This wiki provides a couple of additional information mostly targeted at developers.
+Feel free to create new pages, lay out feature requests, etc. 
+
+### Table of contents
+
+[ViennaCL Roadmap](https://github.com/viennacl/viennacl-dev/wiki/ViennaCL-Roadmap)
