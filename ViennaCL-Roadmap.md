@@ -1,29 +1,32 @@
-## ViennaCL 1.5.x
+## ViennaCL 1.5.x, x > 0
 
-### New Features
-* Integer types: vector<int>, matrix<int>, etc.
-* Scheduler: Allows for fusing operations from multiple code lines into single kernels. Also resolves restrictions from template metaprogramming. Disabled by default.
-* Better support for multithreading (via viennacl::context as a generic layer over OpenMP/CUDA/OpenCL)
-* New kernel generator, linked in via scheduler
-* Low-level C interface ('BLAS library')
-* Multiple inner products with common right vector: Enables improvements for e.g. GMRES
-* Asynchronous copy for vectors
-* Sparse-times-Dense matrix multiplication
-* Element-wise operations for matrices
-* Host and CUDA buffers can now also be supplied to matrices and vectors and used for computations
+### Further polishing
+* Extend interaction of kernel generator and scheduler
+* More device-specific kernels for better performance
+* Reduce compilation times (host and OpenCL, the latter via a better granularity)
+* Stabilize existing (experimental or OpenCL-only) functionality (AMG, SPAI, FFT, etc.)
+* Improve and extend documentation (Doxygen 1.8)
+* Improve performance on MIC
 
 According to our versioning policy, updates to the 1.5.x branch will not change the public API, only fix bugs and improve performance.
 
-## ViennaCL 1.6.x and beyond
+## ViennaCL 1.6.x
+
+### Planned features
+* Hook in external BLAS libraries and use them as a computing backend
+* Stabilize existing (experimental or OpenCL-only) functionality (AMG, SPAI, FFT, etc.)
+* Fast dense solver (LU factorization) with pivoting
+* Distributed vectors and matrices (multiple devices, possibly mixed CUDA/OpenCL/OpenMP). Presumably no MPI, but using shared memory directly). There is a lot of software out there providing MPI across compute nodes, but they struggle with many processes per node. If we can fully exploit a single node, this would help these other packages a lot.
+* Support for reductions (vector-reduction, row-wise reduction, col-wise reduction). Naive OpenMP/CUDA implementation, but integrated in the kernel generator for OpenCL.
+
+## ViennaCL 1.7.x and beyond
 
 ### Planned features
 * Better support for hybrid architectures (AMD APUs, etc.). More hardware of that kind will hit the market...
 * Complex arithmetics
 * More algorithms for eigenvalue computations
-* Stabilize existing (experimental or OpenCL-only) functionality (AMG, SPAI, FFT, etc.)
 * Fast dense solver (LU factorization) with pivoting
-* Distributed vectors and matrices (multiple devices, possibly mixed CUDA/OpenCL/OpenMP). Presumably no MPI, but using shared memory directly). There is lots of software out there providing MPI across compute nodes, but they struggle with many processes per node. If we can fully exploit a single node, this would help these other packages a lot.
-* Support for reductions (vector-reduction, row-wise reduction, col-wise reduction). Naive OpenMP/CUDA implementation, but integrated in the kernel generator for OpenCL.
+
 
 ## ViennaCL 2.0.0
 
