@@ -7,6 +7,7 @@
 * Stabilize existing (experimental or OpenCL-only) functionality (AMG, SPAI, FFT, etc.)
 * Improve and extend documentation (Doxygen 1.8)
 * Improve performance on MIC
+* Get rid of Boost as much as possible/reasonable
 
 According to our versioning policy, updates to the 1.5.x branch will not change the public API, only fix bugs and improve performance.
 
@@ -18,6 +19,7 @@ According to our versioning policy, updates to the 1.5.x branch will not change 
 * Fast dense solver (LU factorization) with pivoting
 * Distributed vectors and matrices (multiple devices, possibly mixed CUDA/OpenCL/OpenMP). Presumably no MPI, but using shared memory directly). There is a lot of software out there providing MPI across compute nodes, but they struggle with many processes per node. If we can fully exploit a single node, this would help these other packages a lot.
 * Support for reductions (vector-reduction, row-wise reduction, col-wise reduction). Naive OpenMP/CUDA implementation, but integrated in the kernel generator for OpenCL.
+* Get rid of Boost as much as possible/reasonable
 
 ## ViennaCL 1.7.x and beyond
 
