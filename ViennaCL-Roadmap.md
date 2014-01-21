@@ -19,6 +19,7 @@ According to our versioning policy, updates to the 1.5.x branch will not change 
 * Fast dense solver (LU factorization) with pivoting
 * Distributed vectors and matrices (multiple devices, possibly mixed CUDA/OpenCL/OpenMP). Presumably no MPI, but using shared memory directly). There is a lot of software out there providing MPI across compute nodes, but they struggle with many processes per node. If we can fully exploit a single node, this would help these other packages a lot.
 * Support for reductions (vector-reduction, row-wise reduction, col-wise reduction). Naive OpenMP/CUDA implementation, but integrated in the kernel generator for OpenCL.
+* Full integration of the micro-scheduler and the generator
 * Get rid of Boost as much as possible/reasonable
 
 ## ViennaCL 1.7.x and beyond
