@@ -2,11 +2,18 @@ This page lists our developer meetings and provides a history of previous meetin
 
 ###  Next meeting
 
-May 17, 2014 at 14:00 CET in channel #ViennaCL at freenode.org
+To be determined...
 
-Agenda:
-  - Features in ViennaCL 1.6.0
-  - Roadmap for PyViennaCL
-  - Benchmark GUI
-  - Summer students working on ViennaCL
-  - (add item as necessary)
+### Meeting on May 17, 2014:
+
+Topics:
+  - Defining features of the 1.6.0 release: 
+    - Full integration of the scheduler, but no kernel fusion magic yet
+    - All HTML-based documentation based on Doxygen 1.8.x
+    - Document kernel caching option through environment variables
+    - Reduce use of uBLAS
+    - API for reductions
+  - Next steps for PyViennaCL
+    - Follow the GSoC project proposal
+    - Integrate remaining ViennaCL features which are not yet available through PyViennaCL
+    - Multi-backend support asks for a plugin-infrastructure. Will be dealt with statically precompiled binaries for the moment.
