@@ -17,3 +17,12 @@ Topics:
     - Follow the GSoC project proposal
     - Integrate remaining ViennaCL features which are not yet available through PyViennaCL
     - Multi-backend support asks for a plugin-infrastructure. Will be dealt with statically precompiled binaries for the moment.
+  - Benchmark GUI:
+    - Not entirely in QML, but try to include cool packages like http://www.flotcharts.org/ or http://canvasjs.com/
+    - First prototype eventually next weekend
+    - Gallery for selecting sparse matrices from the matrix market under consideration
+    - Custom sparse matrix loader
+  - STL-functionality by Albert:
+    - Contribute via fork + pull requests
+    - start with PoC radix sort
+    - full throttle from June 2nd (Karli provides milestone list till then)
