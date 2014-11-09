@@ -17,6 +17,8 @@ According to our versioning policy, updates to the 1.6.x branch will not change 
 * Full integration of the micro-scheduler and the generator
 * Better support for hybrid architectures (AMD APUs, etc.). More hardware of that kind will hit the market...
 * Fast dense solver (LU factorization) with pivoting
+* Better auto-tuned profile (ie we want a profile that minimizes the expected loss of performance over all the possible input, rather than just a profile tuned for big structures)
+* Target more recent hardware (Maxwell, CPUs, and possibly get synchronized with AMD to have preliminary support for the Rx 300 series)
 
 ## ViennaCL 1.8.x and beyond
 
